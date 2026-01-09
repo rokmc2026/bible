@@ -1,0 +1,4 @@
+date_et,book_code,book_kr,start_chap,start_verse,end_chap,end_verse,type,title,note
+2026-01-08,mat,마태복음,5,1,5,12,verse_range,산상수훈(복),
+2026-01-09,gen,창세기,1,,1,,chapter,,
+2026-01-13,act,사도행전,2,,4,,chapter_range,,
